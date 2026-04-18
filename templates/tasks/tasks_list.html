@@ -1,0 +1,14 @@
+{% extends "tasks/_base.html" %}
+
+{% block content %}
+
+    <ul>
+
+        {% for task in task_list %}
+            <li>{{ task.title }} - <small>{{ task.created_at }}</small></li>
+        {% empty %}
+            <li>No hay tareas disponibles</li>
+        {% endfor %}
+
+    </ul>
+{% endblock content %}
